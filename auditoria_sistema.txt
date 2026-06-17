@@ -1,0 +1,101 @@
+02/06/2026 10:28:35 | Usuário: a | Ação: Login efetuado com sucesso
+02/06/2026 10:28:54 | Usuário: a | Ação: Cadastrou cidade na linha do tempo: Paris
+02/06/2026 10:35:38 | Usuário: a | Ação: Login efetuado com sucesso
+02/06/2026 10:36:09 | Usuário: anne | Ação: Login efetuado com sucesso
+02/06/2026 10:38:08 | Usuário: ddd@ | Ação: Novo usuário registrado: a
+02/06/2026 18:34:56 | Usuário: a | Ação: Novo usuário registrado: anne
+02/06/2026 18:35:04 | Usuário: a | Ação: Login efetuado com sucesso
+02/06/2026 18:35:24 | Usuário: a | Ação: Cadastrou cidade na linha do tempo: Brasília
+02/06/2026 18:36:00 | Usuário: a | Ação: Cadastrou o livro: Ana Júlia A Horrível 
+02/06/2026 18:36:17 | Usuário: a | Ação: Cadastrou o livro: AAA
+02/06/2026 18:56:56 | Usuário: aaa | Ação: Login efetuado com sucesso
+02/06/2026 18:57:08 | Usuário: aaa | Ação: ERRO AO SALVAR LIVRO: Erro ao salvar no banco: ERRO: coluna "genero" da relação "livro" não existe
+  Posição: 35
+02/06/2026 19:05:00 | Usuário: aa | Ação: Login efetuado com sucesso
+02/06/2026 19:05:11 | Usuário: aa | Ação: Cadastrou o livro: a
+02/06/2026 19:05:19 | Usuário: aa | Ação: Removeu o livro: A coroa
+02/06/2026 19:05:21 | Usuário: aa | Ação: Removeu o livro: O trono
+02/06/2026 19:05:24 | Usuário: aa | Ação: Removeu o livro: Espinhos
+08/06/2026 19:20:27 | Usuário: a | Ação: Login efetuado com sucesso
+08/06/2026 19:20:48 | Usuário: d | Ação: Login efetuado com sucesso
+08/06/2026 19:20:53 | Usuário: d | Ação: Removeu o livro: A coroa
+08/06/2026 19:20:55 | Usuário: d | Ação: Removeu o livro: O trono
+08/06/2026 19:20:57 | Usuário: d | Ação: Removeu o livro: Espinhos
+08/06/2026 19:20:58 | Usuário: d | Ação: Removeu o livro: A coroa
+08/06/2026 19:21:00 | Usuário: d | Ação: Removeu o livro: O trono
+08/06/2026 19:21:01 | Usuário: d | Ação: Removeu o livro: Espinhos
+08/06/2026 19:21:03 | Usuário: d | Ação: Removeu o livro: O trono
+08/06/2026 19:21:04 | Usuário: d | Ação: Removeu o livro: Espinhos
+08/06/2026 19:21:06 | Usuário: d | Ação: Removeu o livro: O trono
+08/06/2026 19:21:08 | Usuário: d | Ação: Removeu o livro: Espinhos
+08/06/2026 19:21:10 | Usuário: d | Ação: Removeu o livro: a
+08/06/2026 19:21:12 | Usuário: d | Ação: Removeu o livro: A coroa
+08/06/2026 19:21:13 | Usuário: d | Ação: Removeu o livro: A coroa
+08/06/2026 19:21:24 | Usuário: d | Ação: Cadastrou o livro: Espinhos
+08/06/2026 19:40:25 | Usuário: annekarolwna@gmail.com | Ação: ERRO_SISTEMA_LOGIN: Erro ao consultar banco de dados: ERRO: coluna "email" não existe
+  Posição: 29
+08/06/2026 19:41:03 | Usuário: annekarolwna@gmail.com | Ação: Novo usuário registrado: Anne
+08/06/2026 19:41:16 | Usuário: annekarolwna@gmail.com | Ação: ERRO_SISTEMA_LOGIN: Erro ao consultar banco de dados: ERRO: coluna "email" não existe
+  Posição: 29
+08/06/2026 19:46:32 | Usuário: annekarolwna@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+08/06/2026 19:46:51 | Usuário: annekarolwna@gmail.com | Ação: Novo usuário registrado: Anne
+08/06/2026 19:47:03 | Usuário: annekarolwna@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+08/06/2026 19:47:30 | Usuário: annekarolwna@gmail.com | Ação: Novo usuário registrado: Anne
+08/06/2026 19:47:42 | Usuário: annekarolwna@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+08/06/2026 19:50:17 | Usuário: anne@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+08/06/2026 19:50:34 | Usuário: anne@gmail.com | Ação: Novo usuário registrado: anne
+08/06/2026 19:50:43 | Usuário: anne@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+08/06/2026 19:54:40 | Usuário: anne@gmail.com | Ação: USUARIO_CRIADO_SUCESSO
+08/06/2026 19:54:50 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+08/06/2026 19:57:54 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+08/06/2026 19:58:14 | Usuário: annekarol@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+08/06/2026 19:58:29 | Usuário: annekarol@gmail.com | Ação: USUARIO_CRIADO_SUCESSO
+08/06/2026 20:45:20 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+08/06/2026 20:45:46 | Usuário: anne@gmail.com | Ação: Cadastrou cidade na linha do tempo: Luziânia
+09/06/2026 19:12:47 | Usuário: anne@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+09/06/2026 19:12:51 | Usuário: anne@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+09/06/2026 19:12:59 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 19:16:44 | Usuário: a@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+09/06/2026 19:16:58 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 19:17:25 | Usuário: anne@gmail.com | Ação: Cadastrou o livro: Anne
+09/06/2026 20:32:45 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 20:33:09 | Usuário: anne@gmail.com | Ação: Cadastrou cidade na linha do tempo: Porto Seguro
+09/06/2026 20:33:48 | Usuário: anne@gmail.com | Ação: Cadastrou o livro: Binding 13
+09/06/2026 20:34:11 | Usuário: anne@gmail.com | Ação: Removeu o livro: Anne
+09/06/2026 20:49:26 | Usuário: maria@gmail.com | Ação: USUARIO_CRIADO_SUCESSO
+09/06/2026 20:49:37 | Usuário: maria@gmail.com | Ação: LOGIN_FALHA: Credenciais incorretas
+09/06/2026 20:49:43 | Usuário: maria@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 20:50:03 | Usuário: maria@gmail.com | Ação: Cadastrou cidade na linha do tempo: Paris
+09/06/2026 20:50:41 | Usuário: maria@gmail.com | Ação: Cadastrou o livro: A coroa
+09/06/2026 20:50:44 | Usuário: maria@gmail.com | Ação: Removeu o livro: Espinhos
+09/06/2026 20:56:06 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 20:56:23 | Usuário: anne@gmail.com | Ação: Removeu o livro: Binding 13
+09/06/2026 20:56:55 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:49:36 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:50:55 | Usuário: admin@twilight.com | Ação: USUARIO_CRIADO_SUCESSO
+09/06/2026 22:51:01 | Usuário: admin@twilight.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:51:23 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:53:07 | Usuário: admin@twilight.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:53:19 | Usuário: anne@gmail.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:53:32 | Usuário: anne@gmail.com | Ação: Cadastrou o livro: Teste 1
+09/06/2026 22:53:40 | Usuário: admin@twilight.com | Ação: LOGIN_SUCESSO
+09/06/2026 22:56:53 | admin@twilight.com | LOGIN_SUCESSO
+09/06/2026 22:57:47 | nayana@gmail.com | LOGIN_FALHA: Credenciais incorretas
+09/06/2026 22:57:57 | nayana@gmail.com | USUARIO_CRIADO_SUCESSO
+09/06/2026 22:58:01 | nayana@gmail.com | LOGIN_SUCESSO
+09/06/2026 22:58:38 | nayana@gmail.com | Cadastrou cidade na linha do tempo: Rio de Janeiro
+09/06/2026 22:58:56 | admin@twilight.com | LOGIN_SUCESSO
+10/06/2026 19:05:32 | admin@twilight.com | LOGIN_SUCESSO
+10/06/2026 19:26:11 | maria@gmail.com | LOGIN_FALHA: Credenciais incorretas
+10/06/2026 19:26:18 | maria@gmail.com | LOGIN_SUCESSO
+10/06/2026 19:27:46 | maria@gmail.com | Cadastrou o livro: Dom Casmurro
+10/06/2026 19:27:51 | maria@gmail.com | Removeu o livro: Teste 1
+10/06/2026 19:29:56 | admin@twilight.com | LOGIN_SUCESSO
+10/06/2026 20:56:30 | admin@twilight.com | LOGIN_SUCESSO
+16/06/2026 19:12:23 | admin@twilight.com | LOGIN_SUCESSO
+16/06/2026 20:09:44 | admin@twilght.com | LOGIN_FALHA: Credenciais incorretas
+16/06/2026 20:09:53 | admin@twilght.com | LOGIN_FALHA: Credenciais incorretas
+16/06/2026 20:10:06 | admin@twilight.com | LOGIN_SUCESSO
+16/06/2026 22:19:38 | admin@twilight.com | LOGIN_SUCESSO
+16/06/2026 23:05:57 | admin@twilight.com | LOGIN_SUCESSO
+16/06/2026 23:06:33 | admin@twilight.com | Removeu o livro: Dom Casmurro
